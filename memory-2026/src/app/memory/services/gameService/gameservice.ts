@@ -9,9 +9,8 @@ import { CardFactory } from '../cardFactory/card-factory';
 export class Gameservice {
   cardFactory = inject(CardFactory)
 
-  buildGameFromConfig(config: GameConfig){
-    cardValues = this.cardFactory.generateBoard(config.cardType, config.size)
-    gameBoard = new Board()
+  async buildGameFromConfig(config: GameConfig){
+    let cardValues = await this.cardFactory.getCards(config.cardType, Math.floor((config.size*config.size)/2))
   }
 }
 export interface GameConfig {
