@@ -1,0 +1,9 @@
+
+<div [class]="state()" (click)="onClick()">
+    @if (isImageCard()){
+        <img [src]=value()> 
+    } @else {
+        <p>{{ value() }}</p> 
+    }
+</div>
+

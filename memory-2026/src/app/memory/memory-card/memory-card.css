@@ -1,0 +1,17 @@
+.found {
+    background-color: var(--found-color, lightpink);
+}
+
+.closed {
+    background-color: var(--closed-color, lightgreen);
+    img {
+        visibility: hidden;
+    }
+    p {
+        visibility: hidden;
+    }
+    
+}
+.open {
+    background-color: var(--open-color, lightblue);
+}

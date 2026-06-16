@@ -1,0 +1,11 @@
+<div class="board" [style]="boardStyle()">
+    @for (card of cards(); track card) {
+        <app-memory-card 
+            [value]="card"
+            [openColor]="this.openColor()"
+            [closedColor]="this.closedColor()"
+            [foundColor]="this.foundColor()"
+            [isImageCard]="this.isImage()"
+            />
+    }
+</div>
